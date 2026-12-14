@@ -55,8 +55,8 @@ private:
 	// Factor which consistently increases/decreases the angle values travelled by each celestial body
 	float speedFactor{ 1.0f };
 	float cachedSpeedFactor{ 0.0f };
-	constexpr static float SPEED_MIN_THRESHOLD = 0.125f;
-	constexpr static float SPEED_MAX_THRESHOLD = 512.0f;
+	static constexpr float SPEED_MIN_THRESHOLD = 0.125f;
+	static constexpr float SPEED_MAX_THRESHOLD = 512.0f;
 
 	bool isLegendDisplayed{ false };
 };
